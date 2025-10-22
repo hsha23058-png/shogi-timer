@@ -1,5 +1,5 @@
 // 初期値（15分）
-let initialMinutes = 1;
+let initialMinutes = 15;
 
 let timeA = initialMinutes * 60;
 let timeB = initialMinutes * 60;
